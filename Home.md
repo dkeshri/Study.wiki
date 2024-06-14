@@ -2,7 +2,7 @@
 ## Table of content
 
 * Backend
-    * [Migration EF core](./Add.md)
+    * [Migration EF core](./Add)
     * [Web API Docker Image creation](Backend/Store.WebServer/README.md)
 
 * Frontend
