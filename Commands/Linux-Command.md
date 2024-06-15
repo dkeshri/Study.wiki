@@ -1,6 +1,4 @@
-# Linux Command in Terminal
-
-## Basic command
+# Basic command
 
 Check for update the system 
 ```bash
@@ -15,7 +13,7 @@ we can run both command at same time
 sudo apt update && sudo apt upgrade
 ```
 
-## Install Application
+# Install Application
 install the application 
 ```bash
 sudo apt install <PackageName or PackageNames(space saperated)>
@@ -32,9 +30,9 @@ To install multiple application write the command like below example.
 sudo apt install gparted vlc pdfsam-basic
 ```
 
-## Uninstall Application
+# Uninstall Application
 
-### remove the installed Application
+## remove the installed Application
 
 ```bash
 sudo apt remove <PackageName>
@@ -51,7 +49,7 @@ sudo apt-get --purge remove conky conky-all
 ```
 
 
-## To disable any key of keyboard use below cmd
+# To disable any key of keyboard use below cmd
 
 to find keycode use below cmd and press that key you want to disable
 ```bash
