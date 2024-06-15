@@ -1,3 +1,5 @@
+[![Study Repo](https://img.shields.io/badge/study-repo-blue?logo=github)](https://github.com/prometheus-net/prometheus-net)
+[![dkeshri Repo](https://img.shields.io/badge/dkeshri-yellow?logo=github)](https://github.com/prometheus-net/prometheus-net)
 # Summary 
 This wiki is created to learn and implement new concepts. If needed in the future, we can use it as a reference.
 
